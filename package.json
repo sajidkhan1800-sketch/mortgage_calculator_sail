@@ -1,0 +1,17 @@
+{
+  "name": "appian-mortgage-calc-deploy",
+  "version": "1.0.0",
+  "description": "Auto-deploy Mortgage Calculator SAIL interface to Appian via Playwright",
+  "main": "playwright/autodeploy.js",
+  "scripts": {
+    "deploy": "node playwright/autodeploy.js",
+    "install-browsers": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.44.0",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
